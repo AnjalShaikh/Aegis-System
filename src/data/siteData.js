@@ -2,7 +2,7 @@ export const companyInfo = {
   name: "Aegis Systems",
   tagline: "Securing Digital Enterprises",
   industry: "IT Services & Consulting",
-  email: "info@aegissystems.co.in",
+  email: "hr@aegissystems.co.in",
   website: "https://www.aegissystems.co.in",
   address: "Office No. 302, Swargate Business Hub, Pune, Maharashtra - 411042",
   city: "Pune, Maharashtra",

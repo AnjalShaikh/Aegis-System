@@ -5,46 +5,46 @@ import { companyInfo } from "../data/siteData";
 
 const team = [
   {
-    name: "Rajan Mehta",
+    name: "Abrar Shaikh",
     role: "Founder & CEO",
     bio: "20+ years in enterprise IT and cybersecurity, formerly with Deloitte and IBM Security.",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80",
+    image: "/unknown.png",
   },
   {
     name: "Priya Nair",
     role: "Head of IAM Practice",
     bio: "Identity and access management specialist with deep expertise in SailPoint, Okta, and CyberArk.",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    image: "/unknown.png",
   },
   {
     name: "Arjun Desai",
     role: "Cloud Security Lead",
     bio: "AWS and Azure certified architect focused on cloud compliance, zero-trust, and DevSecOps.",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80",
+    image: "/unknown.png",
   },
 ];
 
 const values = [
   {
-    icon: "🔒",
+    abbr: "SF",
     title: "Security First",
     description:
       "Every solution we design puts security at the center — not as an afterthought, but as a foundation.",
   },
   {
-    icon: "🤝",
+    abbr: "CP",
     title: "Client Partnership",
     description:
       "We embed ourselves as a trusted extension of your team, not just a vendor delivering a project.",
   },
   {
-    icon: "📈",
+    abbr: "CI",
     title: "Continuous Improvement",
     description:
       "The threat landscape evolves — so do we. We stay ahead so your organization stays protected.",
   },
   {
-    icon: "💬",
+    abbr: "TR",
     title: "Transparency",
     description:
       "Clear communication, honest assessments, and no jargon. You always know where you stand.",
@@ -84,6 +84,28 @@ const differentiators = [
   },
 ];
 
+const facts = [
+  {
+    label: "Cybersecurity & IAM Focus",
+    detail:
+      "Specialists in identity governance, access management, and cloud security — not generalists.",
+  },
+  {
+    label: "Global Delivery Experience",
+    detail: "Delivered programs for enterprises across India, the US, and Europe.",
+  },
+  {
+    label: "Compliance-Aligned",
+    detail:
+      "Every engagement is mapped to ISO 27001, SOC 2, NIST, and relevant industry frameworks.",
+  },
+  {
+    label: "Long-Term Partnerships",
+    detail:
+      "We don't just deliver and leave — we stay engaged to optimize and evolve your security posture.",
+  },
+];
+
 function AboutPage() {
   return (
     <>
@@ -97,58 +119,38 @@ function AboutPage() {
         subtitle="Aegis Systems is a Pune-based IT services and consulting company focused on delivering secure and scalable technology solutions."
       />
 
-   {/* Who We Are */}
-<section>
-  <div className="container two-column">
-    <div>
-      <h2>Who We Are</h2>
-      <p className="lead">
-        With expertise in cybersecurity, identity and access management, and cloud security,
-        we help businesses strengthen their digital ecosystem and ensure compliance with
-        modern security standards.
-      </p>
-      <ul className="about-facts-list">
-        <li>
-          <span className="about-facts-icon">🔐</span>
+      {/* Who We Are */}
+      <section>
+        <div className="container two-column">
           <div>
-            <strong>Cybersecurity & IAM Focus</strong>
-            <p>Specialists in identity governance, access management, and cloud security — not generalists.</p>
+            <h2>Who We Are</h2>
+            <p className="lead">
+              With expertise in cybersecurity, identity and access management, and cloud security,
+              we help businesses strengthen their digital ecosystem and ensure compliance with
+              modern security standards.
+            </p>
+            <ul className="about-facts-list">
+              {facts.map((fact) => (
+                <li key={fact.label} className="about-fact-item">
+                  <span className="about-fact-dot"></span>
+                  <div>
+                    <strong>{fact.label}</strong>
+                    <p>{fact.detail}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
-        </li>
-        <li>
-          <span className="about-facts-icon">🌐</span>
-          <div>
-            <strong>Global Delivery Experience</strong>
-            <p>Delivered programs for enterprises across India, the US, and Europe.</p>
+          <div className="feature-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+              alt="Aegis Systems team collaborating"
+              className="feature-image"
+              loading="lazy"
+            />
           </div>
-        </li>
-        <li>
-          <span className="about-facts-icon">📋</span>
-          <div>
-            <strong>Compliance-Aligned</strong>
-            <p>Every engagement is mapped to ISO 27001, SOC 2, NIST, and relevant industry frameworks.</p>
-          </div>
-        </li>
-        <li>
-          <span className="about-facts-icon">🤝</span>
-          <div>
-            <strong>Long-Term Partnerships</strong>
-            <p>We don't just deliver and leave — we stay engaged to optimize and evolve your security posture.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-    <div className="feature-image-wrapper">
-      <img
-        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
-        alt="Aegis Systems team collaborating"
-        className="feature-image"
-        loading="lazy"
-      />
-    </div>
-  </div>
-</section>
-
+        </div>
+      </section>
 
       {/* Mission & Values */}
       <section>
@@ -161,7 +163,7 @@ function AboutPage() {
           <div className="about-values-grid">
             {values.map((item) => (
               <article key={item.title} className="about-value-card">
-                <span className="about-value-icon">{item.icon}</span>
+                <span className="about-value-abbr">{item.abbr}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
               </article>

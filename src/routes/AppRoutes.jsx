@@ -9,11 +9,11 @@ import AdminPage from "../pages/AdminPage";
 function AppRoutes() {
   return (
     <Routes>
-      <Route path="/admin" element={<AdminPage />} />
       <Route path="/" element={<HomePage />} />
       <Route path="/about" element={<AboutPage />} />
       <Route path="/services" element={<ServicesPage />} />
       <Route path="/contact" element={<ContactPage />} />
+      <Route path="/admin" element={<AdminPage />} />
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
   );

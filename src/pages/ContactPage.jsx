@@ -15,10 +15,19 @@ function ContactPage() {
         title="Contact Us"
         subtitle="Let's discuss how to secure and scale your digital enterprise."
       />
-      <section>
-        <div className="container">
-          <ContactDetails />
-          <ContactForm />
+      <section className="contact-section">
+        <div className="container contact-layout">
+          <div>
+            <h2>Get in Touch</h2>
+            <p className="lead">
+              Ready to strengthen your security posture? Reach out to our team
+              and we'll get back to you within one business day.
+            </p>
+            <ContactDetails />
+          </div>
+          <div>
+            <ContactForm />
+          </div>
         </div>
       </section>
     </>

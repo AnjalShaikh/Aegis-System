@@ -16,7 +16,7 @@ function ContactForm() {
     setStatus("sending");
 
     try {
-      const response = await fetch("https://formspree.io/f/mvzjanbo", {
+      const response = await fetch("https://formspree.io/f/xqpzooro", {
         method: "POST",
         headers: { Accept: "application/json" },
         body: new FormData(event.target),

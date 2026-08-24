@@ -5,15 +5,21 @@ function Navbar() {
   return (
     <header>
       <div className="container navbar">
-        <div className="brand-wrap">
-          <img src="/Aegis-System/aegis-logo.svg" alt="Aegis Systems logo" className="brand-logo" />
+        <NavLink to="/" className="brand-wrap" aria-label="Aegis Systems home">
+          <img src="/aegis-logo.svg" alt="Aegis Systems logo" className="brand-logo" />
           <div className="brand">{companyInfo.name}</div>
-        </div>
+        </NavLink>
+
         <nav aria-label="Main navigation">
           <ul>
             {navLinks.map((link) => (
               <li key={link.path}>
-                <NavLink to={link.path}>{link.label}</NavLink>
+                <NavLink
+                  to={link.path}
+                  end={link.path === "/"}
+                >
+                  {link.label}
+                </NavLink>
               </li>
             ))}
           </ul>

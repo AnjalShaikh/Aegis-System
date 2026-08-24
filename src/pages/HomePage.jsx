@@ -75,11 +75,12 @@ function HomePage() {
       image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
     },
     {
-      badge: companyInfo.industry,
-      title: "Identity-First Security",
-      subtitle: "Modern IAM architecture with SSO, MFA, and governance controls for every user lifecycle stage.",
-      image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
-    },
+  badge: companyInfo.industry,
+  title: "Identity-First Security",
+  subtitle:
+    "Modern IAM architecture with SSO, MFA, and governance controls for every user lifecycle stage.",
+  image: "/identity.png",
+},
     {
       badge: companyInfo.industry,
       title: "Cloud Compliance Assurance",
