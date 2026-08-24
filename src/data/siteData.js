@@ -13,31 +13,28 @@ export const navLinks = [
   { label: "Home", path: "/" },
   { label: "About Us", path: "/about" },
   { label: "Services", path: "/services" },
-  { label: "Login", path: "/login" },
-  { label: "Signup", path: "/signup" },
   { label: "Contact Us", path: "/contact" },
 ];
 
 export const services = [
   {
-    title: "Identity & Access Management (IAM)",
+    title: "Security Risk & Compliance",
     description:
-      "We implement secure authentication systems including SSO, MFA, and identity governance solutions to manage user access effectively.",
+      "We assess your organization's security posture against industry frameworks like ISO 27001, SOC 2, and NIST — identifying gaps, prioritizing risks, and building a compliance roadmap that actually gets implemented.",
   },
   {
-    title: "Cybersecurity Consulting",
+    title: "Identity Governance & Administration",
     description:
-      "We provide security assessments, architecture design, and risk management solutions to protect enterprise systems.",
+      "We design and implement identity lifecycle management programs that automate provisioning, enforce least-privilege access, and give your security team full visibility over who has access to what — and why.",
   },
   {
-    title: "Cloud Security",
+    title: "Cloud Infrastructure Protection",
     description:
-      "We help secure cloud environments by implementing best practices, monitoring, and compliance frameworks.",
+      "We secure your AWS, Azure, and GCP environments with zero-trust architecture, misconfiguration detection, and continuous compliance monitoring — so your cloud scales safely alongside your business.",
   },
   {
-    title: "IT Consulting",
+    title: "Managed Detection & Response",
     description:
-      "We offer strategic IT consulting services to optimize infrastructure, improve performance, and support digital transformation.",
+      "Our security operations team provides 24x7 threat monitoring, incident triage, and rapid response — reducing the time between detection and containment so breaches don't become disasters.",
   },
 ];
-

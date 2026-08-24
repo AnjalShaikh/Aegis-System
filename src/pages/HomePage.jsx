@@ -2,6 +2,7 @@ import Seo from "../components/common/Seo";
 import HeroSection from "../components/sections/HeroSection";
 import SectionIntro from "../components/sections/SectionIntro";
 import ServiceGrid from "../components/sections/ServiceGrid";
+import { Link } from "react-router-dom";
 import { companyInfo, services } from "../data/siteData";
 
 const highlights = [
@@ -65,11 +66,27 @@ function HomePage() {
         title="Aegis Systems | Securing Digital Enterprises"
         description="Aegis Systems delivers secure, scalable, and enterprise-grade IT solutions in cybersecurity, IAM, and cloud security."
       />
-      <HeroSection
-        badge={companyInfo.industry}
-        title={companyInfo.tagline}
-        subtitle="We deliver secure, scalable, and enterprise-grade IT solutions to help organizations protect and optimize their digital infrastructure."
-        image="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80"
+  <HeroSection
+  slides={[
+    {
+      badge: companyInfo.industry,
+      title: "Securing Digital Enterprises",
+      subtitle: "We deliver secure, scalable, and enterprise-grade IT solutions to help organizations protect and optimize their digital infrastructure.",
+      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+      badge: companyInfo.industry,
+      title: "Identity-First Security",
+      subtitle: "Modern IAM architecture with SSO, MFA, and governance controls for every user lifecycle stage.",
+      image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+      badge: companyInfo.industry,
+      title: "Cloud Compliance Assurance",
+      subtitle: "Best-practice implementation for secure cloud adoption with compliance readiness across your infrastructure.",
+      image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
+    },
+  ]}
 />
       <SectionIntro
         title="Trusted Security & Technology Partner"
@@ -98,7 +115,9 @@ function HomePage() {
         </div>
       </section>
 
-      <ServiceGrid items={services} />
+     
+        <ServiceGrid items={services} />
+  
 
       <section className="metrics-section">
         <div className="container">
@@ -136,7 +155,7 @@ function HomePage() {
           </div>
           <div className="feature-image-wrapper">
             <img
-              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80"
               alt="Enterprise cybersecurity operations center"
               className="feature-image"
               loading="lazy"
@@ -152,9 +171,7 @@ function HomePage() {
             From strategy to implementation, we help enterprises modernize
             infrastructure without compromising security or compliance.
           </p>
-          <a href="/contact" className="cta-link">
-            Talk to Our Experts
-          </a>
+          <Link to="/contact" className="cta-link">Talk to Our Experts</Link>
         </div>
       </section>
     </>

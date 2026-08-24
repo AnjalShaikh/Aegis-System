@@ -2,7 +2,7 @@ import ServiceCard from "../cards/ServiceCard";
 
 function ServiceGrid({ items }) {
   return (
-    <section>
+     <section className="no-top-padding">
       <div className="container">
         <div className="grid">
           {items.map((item) => (

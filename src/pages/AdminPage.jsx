@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import "../styles/admin.css";
 import Seo from "../components/common/Seo";
 
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+
 function AdminPage() {
   const [users, setUsers] = useState([]);
   const [search, setSearch] = useState("");
@@ -16,7 +18,7 @@ function AdminPage() {
 
   // Fetch all users from your Express backend
   useEffect(() => {
-    fetch("http://localhost:5000/api/admin/users")
+    fetch(`${API_BASE_URL}/api/admin/users`)
       .then((r) => r.json())
       .then((data) => {
         setUsers(data);
@@ -30,7 +32,7 @@ function AdminPage() {
 
   const updateUser = async (id, action) => {
     try {
-      const res = await fetch(`http://localhost:5000/api/admin/users/${id}/${action}`, {
+      const res = await fetch(`${API_BASE_URL}/api/admin/users/${id}/${action}`, {
         method: "PATCH",
       });
       if (!res.ok) throw new Error();
@@ -50,7 +52,7 @@ function AdminPage() {
   const deleteUser = async (id) => {
     if (!window.confirm("Are you sure you want to delete this user?")) return;
     try {
-      const res = await fetch(`http://localhost:5000/api/admin/users/${id}`, { method: "DELETE" });
+      const res = await fetch(`${API_BASE_URL}/api/admin/users/${id}`, { method: "DELETE" });
       if (!res.ok) throw new Error();
       setUsers((prev) => prev.filter((u) => u.id !== id));
       showToast("User deleted.");

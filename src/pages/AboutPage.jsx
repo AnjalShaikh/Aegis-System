@@ -26,28 +26,28 @@ const team = [
 
 const values = [
   {
+    icon: "🔒",
     title: "Security First",
     description:
       "Every solution we design puts security at the center — not as an afterthought, but as a foundation.",
-    icon: "🛡️",
   },
   {
+    icon: "🤝",
     title: "Client Partnership",
     description:
       "We embed ourselves as a trusted extension of your team, not just a vendor delivering a project.",
-    icon: "🤝",
   },
   {
+    icon: "📈",
     title: "Continuous Improvement",
     description:
       "The threat landscape evolves — so do we. We stay ahead so your organization stays protected.",
-    icon: "🔄",
   },
   {
+    icon: "💬",
     title: "Transparency",
     description:
       "Clear communication, honest assessments, and no jargon. You always know where you stand.",
-    icon: "💡",
   },
 ];
 
@@ -96,10 +96,59 @@ function AboutPage() {
         title="About Aegis Systems"
         subtitle="Aegis Systems is a Pune-based IT services and consulting company focused on delivering secure and scalable technology solutions."
       />
-      <SectionIntro
-        title="Who We Are"
-        description="With expertise in cybersecurity, identity and access management, and cloud security, we help businesses strengthen their digital ecosystem and ensure compliance with modern security standards."
+
+   {/* Who We Are */}
+<section>
+  <div className="container two-column">
+    <div>
+      <h2>Who We Are</h2>
+      <p className="lead">
+        With expertise in cybersecurity, identity and access management, and cloud security,
+        we help businesses strengthen their digital ecosystem and ensure compliance with
+        modern security standards.
+      </p>
+      <ul className="about-facts-list">
+        <li>
+          <span className="about-facts-icon">🔐</span>
+          <div>
+            <strong>Cybersecurity & IAM Focus</strong>
+            <p>Specialists in identity governance, access management, and cloud security — not generalists.</p>
+          </div>
+        </li>
+        <li>
+          <span className="about-facts-icon">🌐</span>
+          <div>
+            <strong>Global Delivery Experience</strong>
+            <p>Delivered programs for enterprises across India, the US, and Europe.</p>
+          </div>
+        </li>
+        <li>
+          <span className="about-facts-icon">📋</span>
+          <div>
+            <strong>Compliance-Aligned</strong>
+            <p>Every engagement is mapped to ISO 27001, SOC 2, NIST, and relevant industry frameworks.</p>
+          </div>
+        </li>
+        <li>
+          <span className="about-facts-icon">🤝</span>
+          <div>
+            <strong>Long-Term Partnerships</strong>
+            <p>We don't just deliver and leave — we stay engaged to optimize and evolve your security posture.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div className="feature-image-wrapper">
+      <img
+        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+        alt="Aegis Systems team collaborating"
+        className="feature-image"
+        loading="lazy"
       />
+    </div>
+  </div>
+</section>
+
 
       {/* Mission & Values */}
       <section>

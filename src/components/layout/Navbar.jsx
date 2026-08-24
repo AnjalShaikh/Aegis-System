@@ -6,7 +6,7 @@ function Navbar() {
     <header>
       <div className="container navbar">
         <div className="brand-wrap">
-          <img src="/aegis-logo.svg" alt="Aegis Systems logo" className="brand-logo" />
+          <img src="/Aegis-System/aegis-logo.svg" alt="Aegis Systems logo" className="brand-logo" />
           <div className="brand">{companyInfo.name}</div>
         </div>
         <nav aria-label="Main navigation">
